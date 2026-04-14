@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+lark-oapi>=1.0.0
+openai
+redis
+python-dotenv
+loguru
+mcp
+typing_extensions
